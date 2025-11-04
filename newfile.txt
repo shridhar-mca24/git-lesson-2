@@ -1,0 +1,3 @@
+Hello BMS,
+Are you learning git and github?
+Let me help you for that
